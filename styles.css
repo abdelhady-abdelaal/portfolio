@@ -1,0 +1,55 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+}
+
+body {
+    background-color: #e0dbce;
+}
+
+.hero {
+    max-width: 44rem;
+    width: 100%;
+
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.hero h1,
+.hero h2,
+.hero h3 {
+    font-family: "Ubuntu", Arial, Helvetica, sans-serif;
+}
+
+.hero h2,
+.hero h3 {
+    font-weight: normal;
+}
+
+.hero h1 {
+    margin: 0 0 1.3rem 0;
+    letter-spacing: 1.2px;
+}
+
+.hero h2 {
+    margin: 0;
+    font-size: 1rem;
+    color: rgb(45, 45, 45);
+}
+
+.hero h3 {
+    text-transform: uppercase;
+    color: rgb(75, 75, 75);
+    font-size: 0.75rem;
+
+    margin: 0 0 10px 0;
+}
